@@ -42,4 +42,15 @@ Prometheus, Grafana, Loki, Jaeger, Logstash, Kibana, Observability, OAuth 2.0
 
 ---
 
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=dima-846&show_icons=true&theme=tokyonight" alt="GitHub stats" height="180px"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dima-846&layout=compact&theme=tokyonight" alt="Top Languages" height="180px"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=dima-846&theme=tokyonight" alt="GitHub Streak" height="180px"/>
+</p>
+
 ✨ *Open to new opportunities and exciting projects in backend development.*
