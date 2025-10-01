@@ -30,36 +30,6 @@ Docker, Kubernetes, Git, Bash, GitLab CI, Bitbucket, Jenkins, Kafka, RabbitMQ
 **Monitoring & Security:**  
 Prometheus, Grafana, Loki, Jaeger, Logstash, Kibana, Observability, OAuth 2.0  
 
----
-
-### 💼 Work Experience
-
-**PayPal** — *Golang Developer*  
-*Jan 2024 – Present*  
-- Built a Go service with full Kerberos authentication/authorization cycle.  
-- Integrated Cassandra + Redis, achieving **50k+ RPS** under **10k+ concurrent connections**.  
-- Automated CI/CD with Jenkins, reducing release time by **34.5%**.  
-- Onboarded 2 engineers, cutting ramp-up time in half.  
-
-**Abra** — *Backend Engineer*  
-*Jun 2022 – Jan 2024*  
-- Implemented **gRPC + Kafka**, handling **15k RPS** with guaranteed delivery.  
-- Developed MongoDB statistics service, reducing aggregation time by **42.5%**.  
-- Improved monitoring & logging, decreasing incident resolution time by **33.4%**.  
-
-**K12** — *Backend Engineer*  
-*Sep 2020 – May 2022*  
-- Developed a **Go-based catalog service** for 5,000+ retail stores.  
-- Built REST + gRPC APIs, speeding partner onboarding by **48%**.  
-- Optimized PostgreSQL queries, cutting DB load by **30.8%**.  
-
----
-
-### 🎓 Education
-
-**Moscow Aviation Institute**  
-B.Sc. in Control in Engineering Systems (with Honours)  
-*2018 – 2022*
 
 ---
 
