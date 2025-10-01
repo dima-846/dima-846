@@ -1,8 +1,8 @@
 # Hi there, I'm Dima 👋
 
-### 🚀 Golang Backend Developer | 5+ Years of Experience
+### 🚀 Golang Backend Developer | 4+ Years of Experience
 
-I am a **Golang Backend Developer** with over 5 years of experience building scalable, high-performance backend systems.  
+I am a **Golang Backend Developer** with over 4 years of experience building scalable, high-performance backend systems.  
 I have contributed to projects in **finance, aviation, and retail**, working both remotely and on-site in teams of 2 to 40 people.  
 
 💡 I focus on:
